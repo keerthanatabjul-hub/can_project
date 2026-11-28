@@ -321,9 +321,25 @@ Add original screenshots or a short video showing both LED directions and the OF
 </details>
 
 <details>
-<summary><b>📁 Three-Node Hardware / Simulation</b></summary>
+<summary><b>📁 Three-Node Physical Hardware Implementation</b></summary>
+<br>
 
-Add the real connected hardware or simulation circuit if available. Do not use an unrelated circuit image.
+<table>
+<tr>
+<th>Demonstration</th>
+<th>Preview</th>
+</tr>
+
+<tr>
+<td>Complete Three-Node CAN Hardware Setup with Fuel Sensor and LCD Display</td>
+<td>
+<img src="IMAGE_URL" width="500" alt="CAN Hardware Implementation">
+</td>
+</tr>
+
+</table>
+
+<p>Physical hardware prototype using three LPC2129 development boards, CAN communication at 125 kbps, fuel float sensor, DS18B20 temperature sensor and 20x4 LCD.</p>
 
 </details>
 
