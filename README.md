@@ -300,23 +300,23 @@ These are the **documented test procedures and expected outcomes**, not new meas
 The repository does not currently contain a dedicated screenshots or demonstration video directory. Once real captures are available, useful gallery categories are:
 
 <details>
-<summary><b>📁 Fuel Node — ADC and CAN Transmission</b></summary>
+<summary><b>📁 Main Node — LCD Display and CAN Monitoring</b></summary>
 
 <table>
 <tr>
 <td width="40%" valign="middle">
 
-<b>Fuel Node – ADC and CAN Transmission</b>
+<b>Main Node – LCD Display and CAN Monitoring</b>
 
 <p>
-Fuel sensor input is read through ADC and transmitted
-to the other nodes using CAN communication.
+The main node receives CAN messages from the other nodes
+and displays the available system information on the LCD.
 </p>
 
 </td>
 <td width="60%">
 
-<img width="720" height="1600" alt="mainnode_hardware" src="https://github.com/user-attachments/assets/94168227-e0b5-45b9-ac94-87c37a3a33e9" />
+<img width="720" height="1600" alt="mainnode_hardware" src="https://github.com/user-attachments/assets/8bc8bf46-fe1e-452a-9545-0906316eb637" />
 
 
 </td>
