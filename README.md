@@ -302,22 +302,29 @@ The repository does not currently contain a dedicated screenshots or demonstrati
 <details>
 <summary><b>📁 Main Node — LCD and Temperature</b></summary>
 
-Add original screenshots of the LCD fuel gauge, vehicle information and DS18B20 temperature display.
+<p align="center">
+  <img width="720" height="1600" alt="mainnode_hardware" src="https://github.com/user-attachments/assets/a7b69481-17f3-4da5-82c2-e4705adb0dbe" />
 
+</p>
 </details>
 
 <details>
 <summary><b>📁 Fuel Node — ADC and CAN Transmission</b></summary>
 
-Add original screenshots of sensor input, ADC values and CAN ID 3 messages.
+<p align="center">
+ <img width="720" height="1600" alt="fuel_hardware" src="https://github.com/user-attachments/assets/cac1f6ca-1212-46c4-a3f8-13a059a1b781" />
+
+</p>
 
 </details>
 
 <details>
 <summary><b>📁 Indicator Node — Left and Right Sequences</b></summary>
 
-Add original screenshots or a short video showing both LED directions and the OFF state.
+<p align="center">
+  <img width="720" height="1600" alt="indicator_hardware" src="https://github.com/user-attachments/assets/64d8de74-6f11-464c-9c68-55f7fc6c1bf7" />
 
+</p>
 </details>
 
 <details>
