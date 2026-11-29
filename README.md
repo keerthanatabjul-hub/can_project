@@ -311,10 +311,27 @@ The repository does not currently contain a dedicated screenshots or demonstrati
 <details>
 <summary><b>📁 Fuel Node — ADC and CAN Transmission</b></summary>
 
-<p align="center">
- <img width="720" height="1600" alt="fuel_hardware" src="https://github.com/user-attachments/assets/cac1f6ca-1212-46c4-a3f8-13a059a1b781" />
+<table>
+<tr>
+<td width="40%" valign="middle">
 
+<b>Fuel Node – ADC and CAN Transmission</b>
+
+<p>
+Fuel sensor input is read through ADC and transmitted
+to the other nodes using CAN communication.
 </p>
+
+</td>
+<td width="60%">
+
+<img src="images/YOUR_FUEL_NODE_IMAGE.png"
+     alt="Fuel Node ADC and CAN Transmission"
+     width="100%">
+
+</td>
+</tr>
+</table>
 
 </details>
 
