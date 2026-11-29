@@ -334,7 +334,8 @@ Add original screenshots or a short video showing both LED directions and the OF
 <td>Complete Three-Node CAN Hardware Setup with Fuel Sensor and LCD Display</td>
 <td>
 
-<img src="40039.png" width="500" alt="CAN Hardware Implementation">
+<img width="720" height="1600" alt="can_hardware" src="https://github.com/user-attachments/assets/7502c03f-cf1c-496c-8fba-0a07597ed832" />
+
 
 </td>
 </tr>
