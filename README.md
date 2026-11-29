@@ -316,7 +316,9 @@ and displays the available system information on the LCD.
 </td>
 <td width="60%">
 
-<img width="720" height="1600" alt="mainnode_hardware" src="https://github.com/user-attachments/assets/8bc8bf46-fe1e-452a-9545-0906316eb637" />
+<img width="720" height="1600" alt="mainnode_hardware" src="https://github.com/user-attachments/assets/46a5d09b-d5a4-4c97-92d5-bf2456c83504" />
+
+
 
 
 </td>
