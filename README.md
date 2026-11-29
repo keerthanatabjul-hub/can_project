@@ -300,12 +300,29 @@ These are the **documented test procedures and expected outcomes**, not new meas
 The repository does not currently contain a dedicated screenshots or demonstration video directory. Once real captures are available, useful gallery categories are:
 
 <details>
-<summary><b>📁 Main Node — LCD and Temperature</b></summary>
+<summary><b>📁 Fuel Node — ADC and CAN Transmission</b></summary>
 
-<p align="center">
-  <img width="720" height="1600" alt="mainnode_hardware" src="https://github.com/user-attachments/assets/a7b69481-17f3-4da5-82c2-e4705adb0dbe" />
+<table>
+<tr>
+<td width="40%" valign="middle">
 
+<b>Fuel Node – ADC and CAN Transmission</b>
+
+<p>
+Fuel sensor input is read through ADC and transmitted
+to the other nodes using CAN communication.
 </p>
+
+</td>
+<td width="60%">
+
+<img width="720" height="1600" alt="mainnode_hardware" src="https://github.com/user-attachments/assets/94168227-e0b5-45b9-ac94-87c37a3a33e9" />
+
+
+</td>
+</tr>
+</table>
+
 </details>
 
 <details>
@@ -325,9 +342,8 @@ to the other nodes using CAN communication.
 </td>
 <td width="60%">
 
-<img src="images/YOUR_FUEL_NODE_IMAGE.png"
-     alt="Fuel Node ADC and CAN Transmission"
-     width="100%">
+<img width="720" height="1600" alt="fuel_hardware" src="https://github.com/user-attachments/assets/3df45ade-e3e7-426b-a68c-78528fc7f942" />
+
 
 </td>
 </tr>
@@ -336,12 +352,29 @@ to the other nodes using CAN communication.
 </details>
 
 <details>
-<summary><b>📁 Indicator Node — Left and Right Sequences</b></summary>
+<summary><b>📁 Fuel Node — ADC and CAN Transmission</b></summary>
 
-<p align="center">
-  <img width="720" height="1600" alt="indicator_hardware" src="https://github.com/user-attachments/assets/64d8de74-6f11-464c-9c68-55f7fc6c1bf7" />
+<table>
+<tr>
+<td width="40%" valign="middle">
 
+<b>Fuel Node – ADC and CAN Transmission</b>
+
+<p>
+Fuel sensor input is read through ADC and transmitted
+to the other nodes using CAN communication.
 </p>
+
+</td>
+<td width="60%">
+
+<img width="720" height="1600" alt="indicator_hardware" src="https://github.com/user-attachments/assets/1a0d6e71-6d66-448d-8004-d455e26836e7" />
+
+
+</td>
+</tr>
+</table>
+
 </details>
 
 <details>
