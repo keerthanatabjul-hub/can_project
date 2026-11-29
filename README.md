@@ -342,7 +342,7 @@ to the other nodes using CAN communication.
 </td>
 <td width="60%">
 
-<img width="720" height="1600" alt="fuel_hardware" src="https://github.com/user-attachments/assets/3df45ade-e3e7-426b-a68c-78528fc7f942" />
+<img width="720" height="1600" alt="fuel_hardware" src="https://github.com/user-attachments/assets/92150ff3-3f8e-45a6-afbb-6fee21e92dc6" />
 
 
 </td>
@@ -352,23 +352,23 @@ to the other nodes using CAN communication.
 </details>
 
 <details>
-<summary><b>📁 Fuel Node — ADC and CAN Transmission</b></summary>
+<summary><b>📁 Indicator Node — Left and Right Sequences</b></summary>
 
 <table>
 <tr>
 <td width="40%" valign="middle">
 
-<b>Fuel Node – ADC and CAN Transmission</b>
+<b>Indicator Node – Left and Right Sequences</b>
 
 <p>
-Fuel sensor input is read through ADC and transmitted
-to the other nodes using CAN communication.
+The indicator node demonstrates left and right indicator
+sequences and their corresponding OFF state.
 </p>
 
 </td>
 <td width="60%">
 
-<img width="720" height="1600" alt="indicator_hardware" src="https://github.com/user-attachments/assets/1a0d6e71-6d66-448d-8004-d455e26836e7" />
+<img width="720" height="1600" alt="indicator_hardware" src="https://github.com/user-attachments/assets/fcf48f6b-04a7-41f5-9e58-fc3b1bb6de7f" />
 
 
 </td>
