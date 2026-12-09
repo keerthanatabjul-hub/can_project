@@ -457,7 +457,15 @@ The demonstration video showcases the physical project and the three-node CAN-ba
 
 **Video file:** `Output Video.mp4`
 
-[▶ View / Download Output Video.mp4](Output%20Video.mp4)
+
+
+
+
+https://github.com/user-attachments/assets/fd3e2d44-9338-4099-b4e7-81da477a155a
+
+
+
+
 
 </details>
 
