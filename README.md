@@ -50,20 +50,17 @@ The project demonstrates practical implementation of distributed embedded archit
 | CAN communication | Identifiers 1 and 3 |
 | Development | Embedded C and Keil µVision |
 
+
 ## 🏗️ System Architecture
 
-The project follows a three-node distributed architecture. Each node has its own dedicated functionality and communicates through a shared CAN bus.
+The project follows a three-node distributed architecture. Each LPC2129 microcontroller performs a dedicated function and communicates through a shared CAN bus operating at 125 kbps.
 
 ### Complete System Block Diagram
 
-<p align="center">
-  <img src="Media/block_diagram.png"
-       alt="CAN Enabled Driver Information and Monitoring Panel - Three Node Architecture"
-       width="100%">
-</p>
+![CAN Enabled Driver Information and Monitoring Panel - Complete Three Node Architecture](Media/block_diagram.png)
 
 <p align="center">
-  <b>Three LPC2129 ARM7 nodes communicating through a shared CAN bus at 125 kbps.</b>
+<b>Three LPC2129 ARM7 nodes communicating through a shared CAN bus at 125 kbps.</b>
 </p>
 
 ### Detailed System Architecture
@@ -107,6 +104,7 @@ flowchart TB
 
                  CAN Communication: 125 kbps
 ```
+
 
 **Hardware note:** The LPC2129 contains a CAN controller. A suitable external CAN transceiver is required for physical CAN bus communication. The exact transceiver model is not identified in this README.
 
