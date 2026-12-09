@@ -57,7 +57,8 @@ The project follows a three-node distributed architecture. Each LPC2129 microcon
 
 ### Complete System Block Diagram
 
-![CAN Enabled Driver Information and Monitoring Panel - Complete Three Node Architecture](Media/block_diagram.png)
+![Uploading ChatGPT Image Dec 9, 2026, 12_25_26 PM.png…]()
+
 
 <p align="center">
 <b>Three LPC2129 ARM7 nodes communicating through a shared CAN bus at 125 kbps.</b>
