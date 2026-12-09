@@ -34,7 +34,7 @@ Each microcontroller performs a dedicated function:
 
 The project demonstrates practical implementation of distributed embedded architecture, CAN communication, ADC interfacing, external interrupts, GPIO control, LCD interfacing and 1-Wire temperature sensing.
 
-> **Repository status:** The currently published repository contains `README.md` and `can_project.zip`. The individual C, header, Keil and HEX files are documented as contents of the project archive. Live IoT monitoring and a browser dashboard are not implemented or claimed here.
+> **Repository status:** The currently published repository contains `README.md` and `can_project.zip`. Individual C, header, Keil and HEX files are documented as contents of the project archive. Live IoT monitoring and a browser dashboard are not implemented or claimed here.
 
 ## ✨ Implemented Features
 
@@ -206,6 +206,7 @@ The application uses two CAN identifiers for communication between the three nod
 | Fuel value field | `Data1` |
 
 **Main operations:**
+
 - Read analog fuel sensor input.
 - Convert ADC reading into voltage.
 - Calculate fuel percentage.
@@ -334,78 +335,76 @@ can_project/
 
 ## 🖼️ Project Demonstration — Physical Hardware
 
-### Main Node — LCD Display and CAN Monitoring
+The following sections contain photographs of the actual three-node hardware implementation.
 
-<table>
-<tr>
-<td width="40%" valign="middle">
+<details>
+<summary><b>📁 Main Node — LCD Display and CAN Monitoring</b></summary>
 
-**Main Node**
+<br>
 
-The main node receives CAN messages and displays available vehicle information on the LCD.
+The Main Node receives CAN messages, reads temperature information and displays available vehicle information on the 20×4 LCD.
 
-</td>
-<td width="60%">
+<p align="center">
+<img width="90%" alt="Main Node Hardware" src="https://github.com/user-attachments/assets/46a5d09b-d5a4-4c97-92d5-bf2456c83504" />
+</p>
 
-<img width="100%" alt="Main Node Hardware" src="https://github.com/user-attachments/assets/46a5d09b-d5a4-4c97-92d5-bf2456c83504" />
+</details>
 
-</td>
-</tr>
-</table>
+<details>
+<summary><b>📁 Fuel Node — ADC and Fuel Monitoring</b></summary>
 
-### Fuel Node — ADC and CAN Transmission
+<br>
 
-<table>
-<tr>
-<td width="40%" valign="middle">
+The Fuel Node reads the analog fuel sensor, calculates the fuel percentage and transmits the result through CAN communication.
 
-**Fuel Node**
+<p align="center">
+<img width="90%" alt="Fuel Node Hardware" src="https://github.com/user-attachments/assets/92150ff3-3f8e-45a6-afbb-6fee21e92dc6" />
+</p>
 
-The fuel node reads the analog fuel sensor, calculates the fuel percentage and transmits the result through CAN.
+</details>
 
-</td>
-<td width="60%">
+<details>
+<summary><b>📁 Indicator Node — Left and Right LED Sequences</b></summary>
 
-<img width="100%" alt="Fuel Node Hardware" src="https://github.com/user-attachments/assets/92150ff3-3f8e-45a6-afbb-6fee21e92dc6" />
+<br>
 
-</td>
-</tr>
-</table>
+The Indicator Node receives left/right commands and generates the corresponding directional LED sequences.
 
-### Indicator Node — Left and Right Sequences
+<p align="center">
+<img width="90%" alt="Indicator Node Hardware" src="https://github.com/user-attachments/assets/fcf48f6b-04a7-41f5-9e58-fc3b1bb6de7f" />
+</p>
 
-<table>
-<tr>
-<td width="40%" valign="middle">
+</details>
 
-**Indicator Node**
+<details>
+<summary><b>📁 Complete Three-Node Physical Hardware Implementation</b></summary>
 
-The indicator node receives commands and generates left and right directional LED sequences.
+<br>
 
-</td>
-<td width="60%">
+Complete CAN-based hardware prototype consisting of three LPC2129 development boards, fuel sensor, DS18B20 temperature sensor and 20×4 LCD.
 
-<img width="100%" alt="Indicator Node Hardware" src="https://github.com/user-attachments/assets/fcf48f6b-04a7-41f5-9e58-fc3b1bb6de7f" />
+<p align="center">
+<img width="95%" alt="Complete CAN Hardware Setup" src="https://github.com/user-attachments/assets/7502c03f-cf1c-496c-8fba-0a07597ed832" />
+</p>
 
-</td>
-</tr>
-</table>
-
-### Complete Three-Node Hardware Implementation
-
-<img width="100%" alt="Complete CAN Hardware Setup" src="https://github.com/user-attachments/assets/7502c03f-cf1c-496c-8fba-0a07597ed832" />
-
-**Physical prototype:** Three LPC2129 development boards with CAN communication, fuel sensor, DS18B20 temperature sensor and 20×4 LCD.
+</details>
 
 ## 🎥 Project Demonstration Video
 
-The demonstration video is intended to show the physical hardware implementation and working of the three-node CAN-based monitoring system.
+The demonstration video showcases the physical project and the three-node CAN-based monitoring system.
 
-**Video:** `Output Video.mp4`
+<details>
+<summary><b>▶️ Output Video.mp4 — View Project Demonstration</b></summary>
 
-[▶ View Project Demonstration Video](Output%20Video.mp4)
+<br>
 
-> Upload `Output Video.mp4` to the GitHub repository root for the above relative link to work. GitHub may display large MP4 files as a downloadable file rather than an inline preview.
+**Video file:** `Output Video.mp4`
+
+[▶ View / Download Output Video.mp4](Output%20Video.mp4)
+
+</details>
+
+> Upload `Output Video.mp4` to the GitHub repository root for the relative link above to work. GitHub may display large MP4 files as a downloadable file rather than an inline preview.
 
 ## 🧪 Testing and Verification
 
