@@ -243,24 +243,65 @@ flowchart TD
 
 The Fuel Node converts its 10-bit ADC reading into an equivalent analog voltage using the documented firmware calculation.
 
-### ADC to Voltage Conversion
+### 1. ADC to Voltage Conversion
 
-\[
-V_{ADC} = \frac{3.3}{1023} \times ADC_{value}
-\]
+**Formula:**
 
-### Voltage to Fuel Percentage
+```text
+ADC Voltage = (3.3 / 1023) × ADC Value
+```
 
-\[
-Fuel(\%) =
-\begin{cases}
-0, & V_{ADC} \leq 0.45\\
-100, & V_{ADC} \geq 2.10\\
-\frac{V_{ADC}-0.45}{2.10-0.45}\times100, & \text{otherwise}
-\end{cases}
-\]
+Where:
 
-### Example Calibration Values
+- ADC Value = Digital value obtained from the ADC.
+- ADC resolution = 10-bit.
+- ADC range = 0 to 1023.
+- Reference voltage = 3.3 V.
+
+**Example:**
+
+```text
+ADC Value = 512
+
+ADC Voltage = (3.3 / 1023) × 512
+
+ADC Voltage ≈ 1.652 V
+```
+
+### 2. Voltage to Fuel Percentage
+
+The fuel percentage is calculated using the following calibration limits:
+
+- Minimum voltage = 0.45 V → 0% fuel.
+- Maximum voltage = 2.10 V → 100% fuel.
+
+**Calculation Logic:**
+
+```text
+IF ADC Voltage <= 0.45 V
+
+    Fuel Percentage = 0%
+
+ELSE IF ADC Voltage >= 2.10 V
+
+    Fuel Percentage = 100%
+
+ELSE
+
+    Fuel Percentage =
+    ((ADC Voltage - 0.45) / (2.10 - 0.45)) × 100
+```
+
+**Simplified Formula:**
+
+```text
+Fuel Percentage =
+((ADC Voltage - 0.45) / 1.65) × 100
+```
+
+The simplified formula is used only when the ADC voltage is between 0.45 V and 2.10 V.
+
+### 3. Example Calibration Values
 
 | Sensor Voltage | Fuel Percentage |
 |---:|---:|
